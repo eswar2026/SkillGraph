@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SkillGraph Demo
 
 SkillGraph Demo is a Neo4j-backed React and Express app for creating users, adding skills, rating users, and visualizing the resulting graph.
@@ -14,3 +15,7 @@ SkillGraph Demo is a Neo4j-backed React and Express app for creating users, addi
 3. In `frontend/`, run `npm start`.
 
 The frontend expects the API at `http://localhost:5000` by default.
+=======
+# SkillGraph
+SkillGraph is a full-stack web application that allows organizations to track, validate, and visualize employee/student skills through peer ratings. Built with React, Node.js, and Neo4j graph database, it provides an interactive way to see who knows what and who validates whom
+>>>>>>> 7d34c9def9cfd94a86bc44310d2edc13bf423258
