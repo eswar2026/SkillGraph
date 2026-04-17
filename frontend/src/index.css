@@ -1,0 +1,37 @@
+:root {
+  color-scheme: dark;
+  --bg-0: #050816;
+  --bg-1: #0a1226;
+  --bg-2: #13213d;
+  --text: #f4f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(89, 155, 255, 0.22), transparent 32%),
+    radial-gradient(circle at top right, rgba(100, 219, 208, 0.14), transparent 28%),
+    linear-gradient(160deg, var(--bg-0), var(--bg-1) 50%, var(--bg-2));
+  font-family: "Trebuchet MS", "Verdana", sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+svg {
+  overflow: visible;
+}
